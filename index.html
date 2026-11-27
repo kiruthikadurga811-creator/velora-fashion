@@ -1,0 +1,163 @@
+ <escape><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS ABOVE ₹1999
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">VELORA<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Collections</a>
+            <a href="#products">New Arrivals</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" aria-label="Search" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">⌕</button>
+            <a class="icon-btn cart-button" href="cart.html">
+    Bag (<span id="cart-count">0</span>)
+</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE NEW SEASON COLLECTION</p>
+                <h1>Style that<br>speaks <em>you.</em></h1>
+                <p class="hero-description">
+                    Discover timeless essentials and contemporary
+                    pieces designed to elevate your everyday style.
+                </p>
+                <a href="#products" class="primary-btn">EXPLORE COLLECTION ↗</a>
+                <p class="hero-note">EFFORTLESS STYLE. EVERY DAY.</p>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85"
+                    alt="Contemporary fashion editorial">
+                <div class="image-label">
+                    <span>01 / NEW SEASON</span>
+                    <span>TIMELESS BY DESIGN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>Explore our world</h2>
+                </div>
+                <p class="section-note">Pieces for every version of you.</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="Women's fashion">
+                    <div class="category-overlay">
+                        <span>01</span>
+                        <h3>Women</h3>
+                        <span>DISCOVER ↗</span>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80" alt="Men's fashion">
+                    <div class="category-overlay">
+                        <span>02</span>
+                        <h3>Men</h3>
+                        <span>DISCOVER ↗</span>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="Fashion accessories">
+                    <div class="category-overlay">
+                        <span>03</span>
+                        <h3>Accessories</h3>
+                        <span>DISCOVER ↗</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        
+<section class="products section" id="products">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">FRESH FROM VELORA</p>
+            <h2>Latest arrivals</h2>
+        </div>
+        <p class="section-note">Your next favourite is here.</p>
+    </div>
+
+    <!-- Search and Filters -->
+    <div class="shop-controls">
+        <input
+            type="search"
+            id="product-search"
+            placeholder="Search products..."
+            aria-label="Search products"
+        >
+
+        <select id="category-filter" aria-label="Filter category">
+            <option value="All">All Collections</option>
+            <option value="Women">Women</option>
+            <option value="Men">Men</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Footwear">Footwear</option>
+        </select>
+
+        <select id="price-sort" aria-label="Sort by price">
+            <option value="default">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+    </div>
+
+    <p id="results-count" class="results-count"></p>
+
+    <!-- Products are generated by script.js -->
+    <div class="product-grid" id="product-grid"></div>
+
+    <p id="no-products" class="no-products" hidden>
+        No products found. Try another search.
+    </p>
+</section>
+
+        <!-- Brand Story -->
+        <section class="brand-story" id="about">
+            <p class="eyebrow">LESS, BUT BETTER</p>
+            <h2>Good style is never<br>just about clothes.</h2>
+            <p>It's about how you feel when you wear them.</p>
+            <a href="#products" class="secondary-btn">FIND YOUR STYLE ↗</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">VELORA<span>.</span></a>
+        <p>Modern essentials. Timeless confidence.</p>
+        <p class="copyright">© 2026 VELORA. DEMO FASHION STORE.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html></escape>
